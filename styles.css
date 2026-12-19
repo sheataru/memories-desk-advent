@@ -56,8 +56,9 @@ section {
     width: 145px;
     height: 195px;
     margin: 0 auto;
-    background-color: #fff0c2;
-    border-left: 6px solid #976123;
+    color: ivory;
+    background-color: #920000;
+    border-left: 6px solid #024b00;
     padding: 10px 16px 20px 22px;
     transform: rotate(10deg);
     box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
